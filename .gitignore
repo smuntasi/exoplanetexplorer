@@ -1,0 +1,5 @@
+.venv/
+*.fits
+*.gif
+*.png
+__pycache__/
